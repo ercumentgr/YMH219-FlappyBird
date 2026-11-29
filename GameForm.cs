@@ -53,7 +53,7 @@ internal sealed class GameForm : Form
     private void RefreshState()
     {
         status.Text = flight.Ended ? $"Game Over  •  Skor {flight.Score}" :
-            started ? $"Skor {flight.Score}  •  Boşluk / ↑" : "Başlamak için Boşluk veya ↑";
+            started ? $"Skor {flight.Score}  •  Boşluk / Yukarı Ok" : "Başlamak için Boşluk veya Yukarı Ok";
         Invalidate();
     }
 
